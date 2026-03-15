@@ -1,0 +1,34 @@
+{
+  "shop": "First Sweet Shop of Your Town",
+  "description": "Fresh handmade desserts made with love.",
+  "products": [
+    {
+      "id": 1,
+      "name": "Signature Cake",
+      "description": "Moist layers with fresh cream and seasonal fruits.",
+      "price": 22,
+      "image": "https://source.unsplash.com/500x300/?cakes"
+    },
+    {
+      "id": 2,
+      "name": "Cookie Box",
+      "description": "Assorted cookies with chocolate, oatmeal and spice.",
+      "price": 15,
+      "image": "https://source.unsplash.com/500x300/?cookies"
+    },
+    {
+      "id": 3,
+      "name": "Truffle Collection",
+      "description": "Handcrafted chocolates made with premium cocoa.",
+      "price": 30,
+      "image": "https://source.unsplash.com/500x300/?chocolates"
+    },
+    {
+      "id": 4,
+      "name": "Mini Macaron Set",
+      "description": "Colorful macarons in mixed flavors for every celebration.",
+      "price": 18,
+      "image": "https://source.unsplash.com/500x300/?macarons"
+    }
+  ]
+}
